@@ -1,0 +1,111 @@
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column; 
+
+}
+body {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    }
+
+
+body {
+    background-color: rgb(77, 78, 58);
+}
+
+h1 {
+    color: rgb(125, 128, 94);
+    font-size: 42px;
+    text-shadow: rgb(53, 54, 37) 5px 5px 6px;
+    user-select: none;
+
+}
+
+* { 
+   font-family: "Cairo", sans-serif;
+}
+
+input {
+    border: 0.5px solid;
+    border-radius: 18px;
+    width: 400px;
+    text-align: center;
+    background-color: rgb(202, 206, 157);
+    transition: all 0.2s ease;
+    height: 30px;
+
+}
+input:focus {
+    outline: none;
+    height: 34px;
+    border-radius: 30px;
+    background-color: rgb(175, 179, 132);
+    
+    
+
+}
+input::placeholder {
+    color: rgb(118, 121, 80);
+}
+
+input[type="text"] {
+    color :rgb(118, 121, 80);
+
+}
+
+.nameInput {
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    height: 30px;
+    text-align: center;
+    
+}
+
+.studentG {
+    margin: 20px auto;
+    padding: 2px 15px;
+    display: inline-flex;
+    background-color: rgb(202, 206, 157);
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    height: 20px;
+    padding: 10px 20px;
+    user-select: none;
+    color: rgb(118, 121, 80);
+    width: 400px;
+    
+    
+}
+
+.show {
+    display: flex;
+    margin: 0 20px;
+    padding: 14px;
+    align-items: center;
+    text-align: center;
+    background-color: rgb(202, 206, 157);
+    border-radius: 15px;
+    width: 80px;
+    height: 30px;
+    justify-content: center;
+    color : rgb(118, 121, 80);
+    border: none;
+    transition: 0.2s;
+    
+}
+
+.show:hover {   
+    cursor: pointer;
+   width: 90px;
+   background-color: rgb(175, 179, 132);
+}
